@@ -149,8 +149,8 @@ If `get_env` is used with `my-secret`, it retrieves the `payload` value.
     "name": "my-iam-credentials",
     "secret_type": "iam_credentials",
     ...
-    "api_key": "RmnPBn6n1dzoo0v3kyznKEpg0WzdTpW9lW7FtKa017_u",
-    "api_key_id": "ApiKey-dcd0b857-b590-4507-8c64-ae89a23e8d76",
+    "api_key": "12345678901234567890123456789012345678901234",
+    "api_key_id": "ApiKey-12345678-1234-1234-1234-123456789012",
     "service_id": "ServiceId-bb4ccc31-bd31-493a-bb58-52ec399800be"
   }
 ```
