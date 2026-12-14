@@ -2,7 +2,7 @@
 
 copyright:
   years: 2015, 2024
-lastupdated: "2026-02-19"
+lastupdated: "2026-12-14"
 
 keywords: tool integrations, Sonarqube
 
@@ -204,7 +204,7 @@ If you use the SonarQube instance that the pipeline created or a custom SonarQub
    ```
    {: codeblock}
 
-   To learn more about the SonarQube APIs, please refer to [Sonarqube WebAPI documentation](https://next.sonarqube.com/sonarqube/web_api/api/qualitygates){: external}
+   To learn more about the SonarQube APIs, please refer to [Sonarqube WebAPI documentation](https://docs.sonarsource.com/sonarqube-server/extension-guide/web-api/qualitygates){: external}
 
 
    An issue is created for each **Metric Key** that has status as **ERROR**, ensuring that every failing metric is individually tracked and addressed.
@@ -445,7 +445,7 @@ To create **User Token**, open SonarQube Dashboard > click on your Profile pictu
 ![SonarQube User Token](images/sonar-user-token.png){: caption="SonarQube User Token Generation" caption-side="bottom"}
 
 1. The Devops Insights plugin makes the following API calls to Sonarqube server:
-   - [GET api/qualitygates/project_status](https://next.sonarqube.com/sonarqube/web_api/api/qualitygates/project_status){: external}
+   - [GET api/qualitygates/project_status](https://docs.sonarsource.com/sonarqube-server/extension-guide/web-api/qualitygates/project_status){: external}
 
       Requires one of the following permissions:
       - ‘Administer System’
@@ -453,22 +453,22 @@ To create **User Token**, open SonarQube Dashboard > click on your Profile pictu
       - ‘Browse’ on the specified project
       - ‘Execute Analysis’ on the specified project
 
-   - [GET api/measures/component](https://next.sonarqube.com/sonarqube/web_api/api/measures/component){: external}
+   - [GET api/measures/component](https://docs.sonarsource.com/sonarqube-server/extension-guide/web-api/measures/component){: external}
 
       Requires the 'Browse' permission on the specified project(s). component.
 
-   - [GET api/issues/search](https://next.sonarqube.com/sonarqube/web_api/api/issues/search){: external}
+   - [GET api/issues/search](https://docs.sonarsource.com/sonarqube-server/extension-guide/web-api/issues/search){: external}
 
       Requires the 'Browse' permission on the specified project(s).
 
-   - [GET api/ce/task](https://next.sonarqube.com/sonarqube/web_api/api/ce/task){: external}
+   - [GET api/ce/task](https://docs.sonarsource.com/sonarqube-server/extension-guide/web-api/ce/task){: external}
 
       Requires one of the following permissions:
       - 'Administer' at global or project level
       - 'Execute Analysis' at global or project level
 
 2. To fetch the Quality Gate name, the following SonarQube Endpoint is used:
-   - [GET api/qualitygates/get_by_project](https://next.sonarqube.com/sonarqube/web_api/api/qualitygates/get_by_project){: external}
+   - [GET api/qualitygates/get_by_project](https://docs.sonarsource.com/sonarqube-server/extension-guide/web-api/qualitygates/get_by_project){: external}
 
       Requires one of the following permissions:
       - 'Administer System'
@@ -476,11 +476,11 @@ To create **User Token**, open SonarQube Dashboard > click on your Profile pictu
       - 'Browse' on the specified project
 
 3. To fetch the SonarQube detected Hotspots, the following SonarQube Endpoint is used:
-   - [GET api/hotspots/search](https://next.sonarqube.com/sonarqube/web_api/api/hotspots/search){: external}
+   - [GET api/hotspots/search](https://docs.sonarsource.com/sonarqube-server/extension-guide/web-api/hotspots/search){: external}
 
       Requires the 'Browse' permission on the specified project(s).
 
-For more information about the permissions to access the SonarQube Web API, please refer [SonarQube Web API documentation](https://next.sonarqube.com/sonarqube/web_api/){: external}
+For more information about the permissions to access the SonarQube Web API, please refer [SonarQube Web API documentation](https://docs.sonarsource.com/sonarqube-server/extension-guide/web-api){: external}
 
 ### Using your own configuration file
 {: #sonarqube-config-file}
@@ -500,4 +500,4 @@ You can modify your `.pipeline-config.yaml` file to add your own custom script t
 ## Learn more about SonarQube
 {: #sonarqube-learn-more}
 
-To learn more about SonarQube, see [SonarQube Documentation](https://docs.sonarsource.com/sonarqube/latest/){: external}.
+To learn more about SonarQube, see [SonarQube Documentation](https://docs.sonarsource.com/sonarqube-server/latest/){: external}.

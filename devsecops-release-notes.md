@@ -2,7 +2,7 @@
 
 copyright:
   years: 2022, 2026
-lastupdated: "2026-10-21"
+lastupdated: "2026-12-14"
 
 keywords: IBM Cloud DevSecOps release notes, Cloud DevSecOps changes, Cloud DevSecOps updates
 
@@ -1191,7 +1191,7 @@ DevSecOps Continuous Integration for Infrastructure as Code is available as a To
 
 - Enabled DevOps Insights integration for the continuous compliance (CC) template.
 
-If you have an existing CC toolchain, you can set the [`doi-toolchain-id`](/docs/devsecops?topic=devsecops-tutorial-cc-toolchain#tutorial-cc-toolchain-insights) and `doi-environment` properties by linking an existing Insights tool integration from your DevSecOps continuous integration (CI) toolchain.
+If you have an existing CC toolchain, you can set the [`doi-toolchain-id`](/docs/devsecops?topic=devsecops-tutorial-cc-toolchain) and `doi-environment` properties by linking an existing Insights tool integration from your DevSecOps continuous integration (CI) toolchain.
 {: note}
 
 - Added tags to DevSecOps pipeline scripts to visualize Continuous Compliance scan results in the Insights user interface.

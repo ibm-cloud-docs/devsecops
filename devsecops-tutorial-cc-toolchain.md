@@ -2,7 +2,7 @@
 
 copyright:
   years: 2023, 2026
-lastupdated: "2026-10-21"
+lastupdated: "2026-12-14"
 
 keywords: tekton, pipeline, toolchain, cc, automate, automation, continuous delivery, continuous integration, devsecops tutorial, devsecops, continuous compliance, compliance, devops, secure DevOps, satellite, custom target, multiple clusters, shift-left, shift left
 
@@ -37,7 +37,7 @@ Make sure that the following prerequisites are completed. You might reuse the re
 1. Complete [Setting up the prerequisites](/docs/devsecops?topic=devsecops-tutorial-cd-devsecops).
 2. Complete [Setting up a CI toolchain](/docs/devsecops?topic=devsecops-tutorial-ci-toolchain).
 3. Complete [Setting up a CD toolchain](/docs/devsecops?topic=devsecops-tutorial-cd-toolchain).
-4. Refer to, the [CC toolchain practices](/docs/devsecops?topic=devsecops-practices-ci-toolchain).
+4. Refer to, the [CC toolchain practices](/docs/devsecops?topic=devsecops-practices-toolchains#practices-ci-toolchain).
 
 ## Start the CC toolchain set up
 {: #tutorial-cc-toolchain-setup}
