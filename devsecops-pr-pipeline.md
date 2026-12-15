@@ -82,12 +82,26 @@ For more information about the expected output from user script stages, see [Cus
 | `code-pr-finish` | Runs all of the required compliance checks, comments the results to the pull request, and sets their result on the {{site.data.keyword.gitrepos}} repos. |
 {: caption="Compliance scans and checks" caption-side="top"}
 
-## Using PR/MR changes for pipeline config repo
+## Pipeline config repo and branch are mandatory
 {: #cd-devsecops-app-repo-pipeline-config-repo}
 
-If the PR pipeline should consider the changes of the config files/scripts coming from the PR/MR then, the config repo and branch should be empty which can be set as below:
-- The env variables `one-pipeline-repo` , `one-pipeline-config-repo` and `pipeline-config-repo` are empty or not specified in the env variables 
-- The env variables `one-pipeline-config-branch` and `pipeline-config-branch` are empty or not specified in the env variables.
+The `pipeline-config-repo` and `pipeline-config-branch` environment variables are mandatory in the PR pipeline. You must set both to a trusted repo and branch that contains your pipeline config files and custom scripts.
+
+If these variables are empty or not specified, the PR pipeline takes the config files and scripts from the PR/MR itself. Anyone who can open a pull request, including contributors from forks, can then change those files and scripts to run arbitrary code in your pipeline, with access to the pipeline's secrets and credentials. Requiring an explicit, trusted config repo and branch means that only reviewed and approved config is run, and prevents arbitrary code execution from untrusted PR/MR changes.
+{: important}
+
+To verify your setup, make sure that:
+- The env variables `pipeline-config-repo` and `pipeline-config-branch` are set to a trusted repo URL and branch.
+- The env variables `one-pipeline-config-repo` and `one-pipeline-config-branch`, if used, are not empty.
+
+### Example configuration
+{: #cd-devsecops-pr-pipeline-config-example}
+
+| Environment property | Type | Example value |
+|---|---|---|
+| `pipeline-config-repo` | text | `https://github.com/my-org/pipeline-config-repo.git` |
+| `pipeline-config-branch` | text | `main` |
+{: caption="Example pipeline configuration properties" caption-side="top"}
 
 ## Merge pull requests with issues
 {: #cd-devsecops-merge-pr}
