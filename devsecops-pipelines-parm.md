@@ -2,7 +2,7 @@
 
 copyright:
   years: 2022, 2026
-lastupdated: "2026-10-22"
+lastupdated: "2026-12-15"
 
 keywords: DevSecOps, IBM Cloud, maximum retry time, scans
 
@@ -83,8 +83,8 @@ Tables 1 to 5 list and describe the pull request, continuous integration, contin
 |`one-pipeline-dockerconfigjson`		|SECRET		|The base64-encoded Docker `config.json` file that pulls images from a private registry.	|Optional			| Unlocked |
 |`opt-in-pr-updates` | text | To enable cve information updates in PR. Default `1` | Optional | Unlocked |
 |`pipeline-config`		|text		|The configuration file that customizes pipeline behavior.	|Optional			| Locked |
-|`pipeline-config-branch`		|text		|The branch of the DevSecOps pipeline configuration.	|Optional			| Locked |
-|`pipeline-config-repo`		|text		|The repo URL of the DevSecOps pipeline configuration location.	|Optional			| Locked |
+|`pipeline-config-branch`		|text		|The branch of the DevSecOps pipeline configuration. This parameter is mandatory in the PR pipeline. If it is empty, the PR pipeline uses the config files and scripts from the PR/MR itself, so a PR author can run arbitrary code in the pipeline. Set an explicit, trusted branch to prevent this.	|Required			| Locked |
+|`pipeline-config-repo`		|text		|The repo URL of the DevSecOps pipeline configuration location. This parameter is mandatory in the PR pipeline. If it is empty, the PR pipeline uses the config files and scripts from the PR/MR itself, so a PR author can run arbitrary code in the pipeline. Set an explicit, trusted repo to prevent this.	|Required			| Locked |
 |`pipeline-dockerconfigjson`		|SECRET		|The base64-encoded Docker `config.json` file that pulls images from a private registry.	|Optional			| Unlocked |
 |[`pipeline-debug`](#pipeline-parm-pipeline-debug)		|select		|The pipeline debug mode switch.  |Optional			| Unlocked |
 |[`pipeline-display-name`](#pipeline-parm-pipeline-display-name)		|text		|Customizes the display name of pipeline runs and their associated task runs.	|Optional			| Unlocked |
